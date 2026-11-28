@@ -36,6 +36,16 @@ for waveforms. Every project *simulates*, *synthesizes*, and where it matters, i
 
 | Project | What it is | Highlights |
 |---|---|---|
+| **[rv32-emu-verif](https://github.com/avinashkollu-git/rv32-emu-verif)** | Emulation-style verification of an RV32I 5-stage core | UVM on Verilator, C reference model via DPI-C, synthesizable transactors and checkers, SVA, Python regression with failure triage |
+| **[can-controller-rtl](https://github.com/avinashkollu-git/can-controller-rtl)** | CAN 2.0A controller (SystemVerilog, APB) | UVM testbench on Verilator, SVA, C driver co-simulation, SKY130 synthesis |
+| **[amba-uvm-vip](https://github.com/avinashkollu-git/amba-uvm-vip)** | APB3 and AXI4-Lite slaves with UVM agents | SVA protocol checkers, functional coverage, bug-injection regression |
+| **[rv32-synth-sta](https://github.com/avinashkollu-git/rv32-synth-sta)** | Synthesis and static timing of an RV32I core on SKY130 | Yosys + OpenSTA, +25% Fmax from three RTL timing fixes, pipelined multiplier, clock gating, gate-level sim |
+| **[rv32-uarch-perf](https://github.com/avinashkollu-git/rv32-uarch-perf)** | RV32I core with I-cache, 2-bit predictor + BTB, performance counters | C++ performance model within 2.2% of RTL IPC, Perl reporting |
+
+### Earlier Building Blocks
+
+| Project | What it is | Highlights |
+|---|---|---|
 | **[riscv-5stage-core](https://github.com/avinashkollu-git/riscv-5stage-core)** | 32-bit RV32I 5-stage pipelined CPU | Data forwarding, load-use stall, branch flush, bundled Python assembler, all tests pass |
 | **[async-fifo](https://github.com/avinashkollu-git/async-fifo)** | Sync + async (CDC) FIFO | Gray-code pointers, 2-flop synchronizers, registered flags, 167/63 MHz verified |
 | **[spi-master](https://github.com/avinashkollu-git/spi-master)** | Configurable SPI master | All four modes (CPOL/CPHA), programmable clock divider, full-duplex, verified both directions |
@@ -66,7 +76,7 @@ Contributions across respected RISC-V organizations, spanning RTL, hardware docu
 - **[OpenHW CV32E40P formal assertion](https://github.com/openhwfoundation/cv32e40p/pull/1073)** (open): an SVA property for an unreachable controller state (issue #1010), proven with Yosys + SymbiYosys, checked non-vacuous with cover checks, and shown to catch an injected RTL bug.
 - **[OpenHW CVE2 (RISC-V core)](https://github.com/openhwgroup/cve2/pull/334)** (merged): a maintainer-approved fix for IEEE 1800 `$fatal` standards compliance in OpenHW's CVE2 RISC-V core, re-verified by the maintainer on Verilator and Questa. Official **OpenHW Foundation Contributor**.
 - **[OpenHW core-v-mcu](https://github.com/openhwgroup/core-v-mcu/pull/371)** (merged): documented how the APB Timer implements the RISC-V machine timer (`mtime` / `mtimecmp`, MTIME), including the register mapping and a firmware programming sequence, and, on maintainer review, added the standard safe three-step `mtimecmp` update to avoid a spurious machine timer interrupt. Grounded in the RTL.
-- **[CHIPS Alliance riscv-dv](https://github.com/chipsalliance/riscv-dv/pull/1035)** (approved): a Python fix so the CSR test generator reads read-only CSRs instead of emitting illegal writes that hang the test, motivated by lowRISC/ibex#1337.
+- **[CHIPS Alliance riscv-dv](https://github.com/chipsalliance/riscv-dv/pull/1035)** (open, in review): a Python fix so the CSR test generator reads read-only CSRs instead of emitting illegal writes that hang the test, motivated by lowRISC/ibex#1337.
 - **[RISC-V ACT4 on CORE-V Wally](https://github.com/riscv/riscv-arch-test)** (OpenHW, in progress): bringing up RISC-V International's Architectural Certification Tests (ACT4) on the CORE-V Wally core; generated self-checking test ELFs from the Sail reference model, built the Verilator model, and ran the rv32imc suite to 95/95 pass (rv64gc 1969/1976). Also ran ACT4 on CV32E40P (94/94) and built its run flow.
 
 ---
