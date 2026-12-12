@@ -1,7 +1,7 @@
 <h1 align="center">AVINASH KOLLU</h1>
 
 <p align="center">
-  <b>Design Verification / RTL Design Engineer</b> &nbsp;|&nbsp; Electronics &amp; Communication Engineering (2026)
+  <b>Founder, <a href="https://www.rivoryxatechnologies.com">Rivoryxa Technologies</a></b> &nbsp;|&nbsp; RTL and FPGA verification
 </p>
 
 <p align="center">
@@ -11,9 +11,25 @@
 
 <p align="center">
   <a href="mailto:aviinash.kollu@gmail.com"><img src="https://img.shields.io/badge/Email-aviinash.kollu%40gmail.com-red?style=flat-square&logo=gmail&logoColor=white"></a>
-  <a href="https://github.com/search?q=author%3Aavinashkollu-git+is%3Apr+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/OpenHW-3%20merged%20PRs-1f6feb?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://github.com/search?q=author%3Aavinashkollu-git+is%3Apr+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/Merged%20PRs-live%20list-1f6feb?style=flat-square&logo=github&logoColor=white"></a>
   <img src="https://img.shields.io/badge/Focus-RTL%20%7C%20VLSI%20%7C%20Computer%20Architecture-1f6feb?style=flat-square">
 </p>
+
+---
+
+### Selected results
+
+| Organisation | Work | Result |
+|---|---|---|
+| **Microsoft** | CHERIoT Ibex core: wrong limit in a range check | [Merged](https://github.com/microsoft/cheriot-ibex/pull/106) by a Microsoft engineer |
+| **CEA, France** | CV32E40P: do two FPU fixes hold when pipelined? | Yes, in every run: [public report](https://github.com/Rivoryxa-Technologies/core-v-investigation-reports/blob/main/cv32e40p-trl5/02-issue-1060-pipelined-fpu.md) |
+| **ETH Zurich and Bologna** | PULP AXI bus library: width converter | 2 write-response bugs found with formal checks |
+| **UC Berkeley** | Saturn vector unit: wrong float rounding | [Merged](https://github.com/ucb-bar/saturn-vectors/pull/117) |
+| **CHIPS Alliance** | VeeR EL2 core: trap reported the wrong instruction | [Merged](https://github.com/chipsalliance/Cores-VeeR-EL2/pull/651) |
+| **OpenHW Foundation** | CV32E40P core: 15 coverage holes, open two years | All 15 answered: [report](https://github.com/Rivoryxa-Technologies/core-v-investigation-reports/blob/main/cv32e40p-trl5/03-coverage-holes-trl5-scope.md); 3 PRs merged (below) |
+| **Verilator** | Simulator: some assertions could never fail | [Merged](https://github.com/verilator/verilator/pull/9382) |
+
+Every merged pull request, kept up to date by GitHub: [live list](https://github.com/search?q=author%3Aavinashkollu-git+is%3Apr+is%3Amerged&type=pullrequests).
 
 ---
 
@@ -106,4 +122,4 @@ Contributions across respected RISC-V organizations, spanning RTL, hardware docu
   <img src="https://github-readme-stats.vercel.app/api?username=avinashkollu-git&show_icons=true&hide_border=true&theme=github_dark" height="150">
 </p>
 
-<p align="center"><i>Open to Design Verification and RTL Design Engineer (New Grad) roles: India, abroad, and remote.</i></p>
+<p align="center"><i>Founder of <a href="https://www.rivoryxatechnologies.com">Rivoryxa Technologies</a>: pilot verification work for RTL and FPGA teams.</i></p>
